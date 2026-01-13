@@ -1,0 +1,26 @@
+{
+	"id": "adder-ccsmv",
+	"name": "adder-ccsmv",
+	"shortname": "adder-ccsmv",
+	"description": "Controls CCSMV over Brainbox",
+	"version": "1.0.1",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-adder-ccsmv.git",
+	"bugs": "https://github.com/bitfocus/companion-module-adder-ccsmv/issues",
+	"maintainers": [
+		{
+			"name": "Zach Larsen",
+			"email": "zach.larsen@adder.com"
+		}
+	],
+	"runtime": {
+		"type": "node22",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Adder",
+	"products": ["CCSMV"],
+	"keywords": []
+}
